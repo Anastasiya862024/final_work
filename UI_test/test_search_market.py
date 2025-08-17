@@ -14,7 +14,7 @@ def test_search_market():
             page.open()
 
         with allure.step("Поиск магазина 'Пятёрочка'"):
-            page.search_product("Пятёрочка")  # Исправлено search_produkt -> search_product
+            page.search_product("Пятёрочка")
 
     finally:
         with allure.step("Завершение теста: закрытие браузера"):
